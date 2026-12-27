@@ -18,7 +18,7 @@ polymer-screening-ml/
 ## Installation
 
 ```bash
-git clone https://github.com/<user>/polymer-screening-ml.git
+git clone https://github.com/jiyanajeeb-blip/polymer-screening-ml.git
 cd polymer-screening-ml
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
