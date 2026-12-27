@@ -1,0 +1,100 @@
+Phase 9 run: 2026-11-27T12:56:32
+  learning curve repeat 0 fold 0 done | 4.3 min
+  learning curve repeat 0 fold 1 done | 8.5 min
+  learning curve repeat 0 fold 2 done | 12.8 min
+  learning curve repeat 0 fold 3 done | 16.9 min
+  learning curve repeat 0 fold 4 done | 21.1 min
+  learning curve repeat 1 fold 0 done | 25.3 min
+  learning curve repeat 1 fold 1 done | 29.3 min
+  learning curve repeat 1 fold 2 done | 33.5 min
+  learning curve repeat 1 fold 3 done | 37.6 min
+  learning curve repeat 1 fold 4 done | 41.8 min
+  learning curve repeat 2 fold 0 done | 46.0 min
+  learning curve repeat 2 fold 1 done | 50.2 min
+  learning curve repeat 2 fold 2 done | 54.3 min
+  learning curve repeat 2 fold 3 done | 58.4 min
+  learning curve repeat 2 fold 4 done | 62.5 min
+  learning curve repeat 3 fold 0 done | 66.7 min
+  learning curve repeat 3 fold 1 done | 70.9 min
+  learning curve repeat 3 fold 2 done | 75.0 min
+  learning curve repeat 3 fold 3 done | 79.2 min
+  learning curve repeat 3 fold 4 done | 83.3 min
+  learning curve repeat 4 fold 0 done | 87.5 min
+  learning curve repeat 4 fold 1 done | 91.6 min
+  learning curve repeat 4 fold 2 done | 95.7 min
+  learning curve repeat 4 fold 3 done | 99.8 min
+  learning curve repeat 4 fold 4 done | 104.1 min
+[transfer Ei] B vs A at 25%: 0.597 vs 0.596 eV, diff +0.001 (95% CI -0.080 to +0.082), p = 0.98, Holm 1, better 57/125; P(B better by > 0.01 eV) 0.394, P(equivalent) 0.192, P(A better) 0.414
+[transfer Ei] B vs A at 50%: 0.540 vs 0.536 eV, diff +0.005 (95% CI -0.039 to +0.048), p = 0.83, Holm 1, better 53/125; P(B better by > 0.01 eV) 0.251, P(equivalent) 0.344, P(A better) 0.405
+[transfer Ei] B vs A at 75%: 0.508 vs 0.508 eV, diff +0.000 (95% CI -0.027 to +0.028), p = 0.99, Holm 1, better 70/125; P(B better by > 0.01 eV) 0.235, P(equivalent) 0.525, P(A better) 0.240
+[transfer Ei] B vs A at 100%: 0.475 vs 0.477 eV, diff -0.002 (95% CI -0.032 to +0.027), p = 0.86, Holm 1, better 15/25; P(B better by > 0.01 eV) 0.300, P(equivalent) 0.507, P(A better) 0.193
+[transfer Eea] B vs A at 25%: 0.478 vs 0.551 eV, diff -0.073 (95% CI -0.206 to +0.059), p = 0.28, Holm 0.8, better 101/125; P(B better by > 0.01 eV) 0.827, P(equivalent) 0.065, P(A better) 0.108
+[transfer Eea] B vs A at 50%: 0.403 vs 0.445 eV, diff -0.042 (95% CI -0.101 to +0.016), p = 0.16, Holm 0.62, better 108/125; P(B better by > 0.01 eV) 0.861, P(equivalent) 0.099, P(A better) 0.040
+[transfer Eea] B vs A at 75%: 0.373 vs 0.395 eV, diff -0.023 (95% CI -0.063 to +0.018), p = 0.27, Holm 0.8, better 97/125; P(B better by > 0.01 eV) 0.734, P(equivalent) 0.210, P(A better) 0.056
+[transfer Eea] B vs A at 100%: 0.362 vs 0.371 eV, diff -0.010 (95% CI -0.041 to +0.021), p = 0.52, Holm 0.8, better 16/25; P(B better by > 0.01 eV) 0.497, P(equivalent) 0.404, P(A better) 0.099
+polyBERT from kuelumbus/polyBERT failed: RepositoryNotFoundError: 401 Client Error. (Request ID: Root=1-6b09b5a6-1917c83736fc4dcc3de777da;8e3fb345-07ae-42a2-aee1-f4dbf298a7c2)
+
+Repositor
+polyBERT loaded from cooperzvegintzov/polyBERT
+HOPV15: 220 polymers | Mordred 1207 | Morgan counts 770 | polyBERT 600
+  optical gap repeat 0 done | 9.9 min
+  optical gap repeat 1 done | 19.7 min
+  optical gap repeat 2 done | 29.5 min
+  optical gap repeat 3 done | 39.3 min
+  optical gap repeat 4 done | 49.2 min
+  −HOMO repeat 0 done | 60.1 min
+  −HOMO repeat 1 done | 71.2 min
+  −HOMO repeat 2 done | 82.2 min
+  −HOMO repeat 3 done | 93.2 min
+  −HOMO repeat 4 done | 104.2 min
+  −LUMO repeat 0 done | 114.5 min
+  −LUMO repeat 1 done | 124.8 min
+  −LUMO repeat 2 done | 135.1 min
+  −LUMO repeat 3 done | 145.4 min
+  −LUMO repeat 4 done | 155.8 min
+[grouped optical gap vs Mean baseline] Mordred + CatBoost (k = 50): 0.193 vs 0.222 eV, diff -0.029 (95% CI -0.070 to +0.012), p = 0.16, Holm 0.81, better 16/21
+[grouped optical gap vs Mean baseline] Morgan counts + CatBoost: 0.178 vs 0.222 eV, diff -0.044 (95% CI -0.074 to -0.014), p = 0.0059, Holm 0.047, better 21/21
+[grouped optical gap vs Mean baseline] Morgan counts + random forest: 0.184 vs 0.222 eV, diff -0.037 (95% CI -0.065 to -0.010), p = 0.01, Holm 0.073, better 21/21
+[grouped optical gap vs Mean baseline] polyBERT + Gaussian process: 0.210 vs 0.222 eV, diff -0.012 (95% CI -0.040 to +0.016), p = 0.38, Holm 1, better 13/21
+[grouped optical gap vs Mean baseline] polyBERT + ridge: 0.220 vs 0.222 eV, diff -0.002 (95% CI -0.044 to +0.040), p = 0.93, Holm 1, better 13/21
+[grouped optical gap vs Mean baseline] polyBERT + CatBoost: 0.191 vs 0.222 eV, diff -0.030 (95% CI -0.053 to -0.008), p = 0.011, Holm 0.073, better 21/21
+[grouped optical gap vs Mean baseline] DFT model, calibrated: 0.227 vs 0.222 eV, diff +0.006 (95% CI -0.014 to +0.025), p = 0.55, Holm 1, better 7/21
+[grouped optical gap vs Mean baseline] Δ-learning: calibrated DFT + Mordred CatBoost: 0.199 vs 0.222 eV, diff -0.023 (95% CI -0.067 to +0.020), p = 0.28, Holm 1, better 15/21
+[grouped optical gap vs Mordred + CatBoost (k = 50)] Morgan counts + CatBoost: 0.178 vs 0.193 eV, diff -0.015 (95% CI -0.043 to +0.013), p = 0.27, Holm 1, better 13/21
+[grouped optical gap vs Mordred + CatBoost (k = 50)] Morgan counts + random forest: 0.184 vs 0.193 eV, diff -0.009 (95% CI -0.034 to +0.016), p = 0.48, Holm 1, better 12/21
+[grouped optical gap vs Mordred + CatBoost (k = 50)] polyBERT + Gaussian process: 0.210 vs 0.193 eV, diff +0.017 (95% CI -0.020 to +0.053), p = 0.35, Holm 1, better 7/21
+[grouped optical gap vs Mordred + CatBoost (k = 50)] polyBERT + ridge: 0.220 vs 0.193 eV, diff +0.027 (95% CI +0.007 to +0.047), p = 0.011, Holm 0.078, better 1/21
+[grouped optical gap vs Mordred + CatBoost (k = 50)] polyBERT + CatBoost: 0.191 vs 0.193 eV, diff -0.002 (95% CI -0.036 to +0.033), p = 0.92, Holm 1, better 12/21
+[grouped optical gap vs Mordred + CatBoost (k = 50)] DFT model, calibrated: 0.227 vs 0.193 eV, diff +0.034 (95% CI +0.005 to +0.064), p = 0.025, Holm 0.15, better 5/21
+[grouped optical gap vs Mordred + CatBoost (k = 50)] Δ-learning: calibrated DFT + Mordred CatBoost: 0.199 vs 0.193 eV, diff +0.006 (95% CI -0.004 to +0.016), p = 0.25, Holm 1, better 5/21
+[grouped −HOMO vs Mean baseline] Mordred + CatBoost (k = 50): 0.211 vs 0.232 eV, diff -0.021 (95% CI -0.039 to -0.003), p = 0.027, Holm 0.16, better 23/25
+[grouped −HOMO vs Mean baseline] Morgan counts + CatBoost: 0.219 vs 0.232 eV, diff -0.013 (95% CI -0.038 to +0.012), p = 0.28, Holm 1, better 18/25
+[grouped −HOMO vs Mean baseline] Morgan counts + random forest: 0.225 vs 0.232 eV, diff -0.007 (95% CI -0.031 to +0.018), p = 0.59, Holm 1, better 16/25
+[grouped −HOMO vs Mean baseline] polyBERT + Gaussian process: 0.208 vs 0.232 eV, diff -0.024 (95% CI -0.043 to -0.004), p = 0.018, Holm 0.14, better 23/25
+[grouped −HOMO vs Mean baseline] polyBERT + ridge: 0.223 vs 0.232 eV, diff -0.009 (95% CI -0.042 to +0.024), p = 0.58, Holm 1, better 17/25
+[grouped −HOMO vs Mean baseline] polyBERT + CatBoost: 0.215 vs 0.232 eV, diff -0.017 (95% CI -0.030 to -0.003), p = 0.019, Holm 0.14, better 23/25
+[grouped −HOMO vs Mean baseline] DFT model, calibrated: 0.233 vs 0.232 eV, diff +0.001 (95% CI -0.004 to +0.006), p = 0.69, Holm 1, better 18/25
+[grouped −HOMO vs Mean baseline] Δ-learning: calibrated DFT + Mordred CatBoost: 0.213 vs 0.232 eV, diff -0.019 (95% CI -0.038 to +0.000), p = 0.056, Holm 0.28, better 22/25
+[grouped −HOMO vs Mordred + CatBoost (k = 50)] Morgan counts + CatBoost: 0.219 vs 0.211 eV, diff +0.008 (95% CI -0.016 to +0.032), p = 0.5, Holm 1, better 10/25
+[grouped −HOMO vs Mordred + CatBoost (k = 50)] Morgan counts + random forest: 0.225 vs 0.211 eV, diff +0.014 (95% CI -0.011 to +0.040), p = 0.25, Holm 1, better 10/25
+[grouped −HOMO vs Mordred + CatBoost (k = 50)] polyBERT + Gaussian process: 0.208 vs 0.211 eV, diff -0.003 (95% CI -0.025 to +0.020), p = 0.82, Holm 1, better 12/25
+[grouped −HOMO vs Mordred + CatBoost (k = 50)] polyBERT + ridge: 0.223 vs 0.211 eV, diff +0.012 (95% CI -0.029 to +0.053), p = 0.55, Holm 1, better 10/25
+[grouped −HOMO vs Mordred + CatBoost (k = 50)] polyBERT + CatBoost: 0.215 vs 0.211 eV, diff +0.004 (95% CI -0.019 to +0.027), p = 0.7, Holm 1, better 13/25
+[grouped −HOMO vs Mordred + CatBoost (k = 50)] DFT model, calibrated: 0.233 vs 0.211 eV, diff +0.022 (95% CI +0.003 to +0.041), p = 0.024, Holm 0.17, better 2/25
+[grouped −HOMO vs Mordred + CatBoost (k = 50)] Δ-learning: calibrated DFT + Mordred CatBoost: 0.213 vs 0.211 eV, diff +0.002 (95% CI -0.003 to +0.008), p = 0.39, Holm 1, better 7/25
+[grouped −LUMO vs Mean baseline] Mordred + CatBoost (k = 50): 0.293 vs 0.307 eV, diff -0.015 (95% CI -0.043 to +0.013), p = 0.29, Holm 1, better 14/21
+[grouped −LUMO vs Mean baseline] Morgan counts + CatBoost: 0.290 vs 0.307 eV, diff -0.017 (95% CI -0.045 to +0.011), p = 0.23, Holm 1, better 14/21
+[grouped −LUMO vs Mean baseline] Morgan counts + random forest: 0.298 vs 0.307 eV, diff -0.009 (95% CI -0.035 to +0.016), p = 0.45, Holm 1, better 11/21
+[grouped −LUMO vs Mean baseline] polyBERT + Gaussian process: 0.316 vs 0.307 eV, diff +0.009 (95% CI -0.022 to +0.040), p = 0.56, Holm 1, better 10/21
+[grouped −LUMO vs Mean baseline] polyBERT + ridge: 0.343 vs 0.307 eV, diff +0.036 (95% CI -0.002 to +0.073), p = 0.061, Holm 0.49, better 4/21
+[grouped −LUMO vs Mean baseline] polyBERT + CatBoost: 0.309 vs 0.307 eV, diff +0.001 (95% CI -0.023 to +0.026), p = 0.91, Holm 1, better 11/21
+[grouped −LUMO vs Mean baseline] DFT model, calibrated: 0.309 vs 0.307 eV, diff +0.001 (95% CI -0.012 to +0.014), p = 0.84, Holm 1, better 14/21
+[grouped −LUMO vs Mean baseline] Δ-learning: calibrated DFT + Mordred CatBoost: 0.290 vs 0.307 eV, diff -0.017 (95% CI -0.050 to +0.016), p = 0.28, Holm 1, better 13/21
+[grouped −LUMO vs Mordred + CatBoost (k = 50)] Morgan counts + CatBoost: 0.290 vs 0.293 eV, diff -0.002 (95% CI -0.028 to +0.024), p = 0.86, Holm 1, better 10/21
+[grouped −LUMO vs Mordred + CatBoost (k = 50)] Morgan counts + random forest: 0.298 vs 0.293 eV, diff +0.005 (95% CI -0.020 to +0.031), p = 0.67, Holm 1, better 8/21
+[grouped −LUMO vs Mordred + CatBoost (k = 50)] polyBERT + Gaussian process: 0.316 vs 0.293 eV, diff +0.024 (95% CI -0.009 to +0.056), p = 0.14, Holm 0.85, better 4/21
+[grouped −LUMO vs Mordred + CatBoost (k = 50)] polyBERT + ridge: 0.343 vs 0.293 eV, diff +0.050 (95% CI +0.024 to +0.077), p = 0.00079, Holm 0.0055, better 0/21
+[grouped −LUMO vs Mordred + CatBoost (k = 50)] polyBERT + CatBoost: 0.309 vs 0.293 eV, diff +0.016 (95% CI -0.013 to +0.045), p = 0.26, Holm 1, better 4/21
+[grouped −LUMO vs Mordred + CatBoost (k = 50)] DFT model, calibrated: 0.309 vs 0.293 eV, diff +0.016 (95% CI -0.015 to +0.047), p = 0.29, Holm 1, better 8/21
+[grouped −LUMO vs Mordred + CatBoost (k = 50)] Δ-learning: calibrated DFT + Mordred CatBoost: 0.290 vs 0.293 eV, diff -0.003 (95% CI -0.012 to +0.007), p = 0.56, Holm 1, better 15/21
+Phase 9 complete.

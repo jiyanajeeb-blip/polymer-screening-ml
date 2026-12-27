@@ -1,0 +1,8 @@
+Setting,Window (eV),Offset (eV),ZnO: P ≥ 0.5,ZnO: point pass,TiO2: P ≥ 0.5,TiO2: point pass
+Baseline,1.8–2.5,0.3,253,846,221,783
+Window −0.2 eV,1.6–2.3,0.3,81,398,73,365
+Window +0.2 eV,2.0–2.7,0.3,553,1541,501,1448
+Offset 0.2 eV,1.8–2.5,0.2,339,985,289,898
+Offset 0.5 eV,1.8–2.5,0.5,172,584,156,509
+Oxide edges −0.3 eV,1.8–2.5,0.3,148,448,130,398
+Oxide edges +0.3 eV,1.8–2.5,0.3,514,1334,459,1259

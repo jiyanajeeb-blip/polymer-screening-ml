@@ -1,0 +1,55 @@
+cid,route,role,smiles,note,in_stock,route_found,steps,difficulty_1_10,key_precursors
+C001572,Suzuki,dibromide,Brc1cc(CCCCC)c(C(=O)c2ccc(Br)s2)s1,,no,yes,2,1,NBS; 5-bromothiophene-2-carbonyl chloride; 3-pentylthiophene
+C001572,Suzuki,bis-boronate,c1(B9OC(C)(C)C(C)(C)O9)ccc(-c2ccc(B8OC(C)(C)C(C)(C)O8)s2)s1,,no,yes,2,1,bithiophene boronic acid; pinacol
+C001572,Stille,dibromide,Brc1cc(CCCCC)c(C(=O)c2ccc(Br)s2)s1,,no,yes,2,1,NBS; 5-bromothiophene-2-carbonyl chloride; 3-pentylthiophene
+C001572,Stille,bis-stannane,c1([Sn](C)(C)C)ccc(-c2ccc([Sn](C)(C)C)s2)s1,,no,yes,2,1,"2,2'-bithiophene; Me3SnCl"
+C001572,DArP,dibromide,Brc1cc(CCCCC)c(C(=O)c2ccc(Br)s2)s1,,no,yes,2,1,NBS; 5-bromothiophene-2-carbonyl chloride; 3-pentylthiophene
+C001572,DArP,C-H partner,c1ccc(-c2cccs2)s1,,yes,yes,0,0,in stock
+C001572,Oxidative (FeCl3),monomer,c1ccc(-c2ccc(-c3cc(CCCCC)c(C(=O)c4cccs4)s3)s2)s1,electron-poor ketone end slows oxidation,no,yes,4,3,"2,2'-bithiophene; NBS; thiophene-2-carbonyl chloride; 3-pentylthiophene"
+C001572,Friedel-Crafts acylation,AB monomer,O=C(Cl)c1sc(-c2ccc(-c3ccc(-c4cccs4)s3)s2)cc1CCCCC,,no,yes,5,4,bromobutane; 3-methyl-5-bromothiophene-2-carboxylic acid; trimethyl borate; bithiophene boronic acid; 2-bromothiophene; oxalyl chloride
+C001594,Suzuki,dibromide,Brc1cnc(C(=O)c2ccc(Br)s2)s1,,no,yes,2,1,NBS; 2-bromothiophene; thiazole-2-carbonyl chloride
+C001594,Suzuki,bis-boronate,c1(B9OC(C)(C)C(C)(C)O9)ccc(-c2ccc(B8OC(C)(C)C(C)(C)O8)s2)s1,,no,yes,2,1,bithiophene boronic acid; pinacol
+C001594,Stille,dibromide,Brc1cnc(C(=O)c2ccc(Br)s2)s1,,no,yes,2,1,NBS; 2-bromothiophene; thiazole-2-carbonyl chloride
+C001594,Stille,bis-stannane,c1([Sn](C)(C)C)ccc(-c2ccc([Sn](C)(C)C)s2)s1,,no,yes,2,1,"2,2'-bithiophene; Me3SnCl"
+C001594,DArP,dibromide,Brc1cnc(C(=O)c2ccc(Br)s2)s1,,no,yes,2,1,NBS; 2-bromothiophene; thiazole-2-carbonyl chloride
+C001594,DArP,C-H partner,c1ccc(-c2cccs2)s1,,yes,yes,0,0,in stock
+C001594,Oxidative (FeCl3),monomer,c1ccc(-c2ccc(-c3cnc(C(=O)c4cccs4)s3)s2)s1,thiazole/ketone end electron-poor,no,yes,3,2,"2,2'-bithiophene; NBS; thienyl thiazolyl ketone"
+C001594,Friedel-Crafts acylation,AB monomer,O=C(Cl)c1ncc(-c2ccc(-c3ccc(-c4cccs4)s3)s2)s1,,no,yes,4,3,thienylboronic acid; 2-bromothiophene; 5-bromothiazole-2-carboxylic acid; SOCl2
+C005102,Suzuki,dibromide,Brc1cccc(C(=S)c2ccc(Br)s2)n1,"thioketone: make as ketone, thionate (Lawesson) after polymerization; ketone analogue Brc1cccc(C(=O)c2ccc(Br)s2)n1: route found, 1 step(s) + thionation",no,no,4,7,no complete route to stock (thioketone)
+C005102,Suzuki,bis-boronate,c1(B9OC(C)(C)C(C)(C)O9)ccc(-c2ccc(B8OC(C)(C)C(C)(C)O8)cc2)cc1,,no,yes,2,2,biphenylboronic acid; pinacol borane reagents
+C005102,Stille,dibromide,Brc1cccc(C(=S)c2ccc(Br)s2)n1,"ketone analogue Brc1cccc(C(=O)c2ccc(Br)s2)n1: route found, 1 step(s) + thionation",no,no,4,7,no complete route to stock (thioketone)
+C005102,Stille,bis-stannane,c1([Sn](C)(C)C)ccc(-c2ccc([Sn](C)(C)C)cc2)cc1,,no,yes,3,2,"Me3SnCl; 4-bromophenylboronic acid; 1,4-dibromobenzene"
+C005102,DArP,AB monomer,Brc1ccc(-c2ccc(-c3cccc(C(=S)c4cccs4)n3)cc2)cc1,single thiophene C-H; AB-type,no,no,timeout,timeout,no route within the time limit
+C005102,Oxidative (FeCl3),n/a,,backbone bonds are not thiophene-thiophene,,,,,
+C005102,Friedel-Crafts acylation,n/a,,aryl-C(=S) bond not made by acylation,,,,,
+C034203,Suzuki,dibromide,Brc1ccc(C(=S)c2ccc(Br)s2)cc1,"thioketone: make as ketone, thionate after polymerization; ketone analogue Brc1ccc(C(=O)c2ccc(Br)s2)cc1: route found, 1 step(s) + thionation",no,no,timeout,timeout,no route within the time limit
+C034203,Suzuki,bis-boronate,c1(B9OC(C)(C)C(C)(C)O9)ccc(-c2ccc(B8OC(C)(C)C(C)(C)O8)cc2)cc1,,no,yes,2,2,biphenylboronic acid; pinacol borane reagents
+C034203,Stille,dibromide,Brc1ccc(C(=S)c2ccc(Br)s2)cc1,"ketone analogue Brc1ccc(C(=O)c2ccc(Br)s2)cc1: route found, 1 step(s) + thionation",no,no,timeout,timeout,no route within the time limit
+C034203,Stille,bis-stannane,c1([Sn](C)(C)C)ccc(-c2ccc([Sn](C)(C)C)cc2)cc1,,no,yes,3,2,"Me3SnCl; 4-bromophenylboronic acid; 1,4-dibromobenzene"
+C034203,DArP,AB monomer,Brc1ccc(-c2ccc(-c3ccc(C(=S)c4cccs4)cc3)cc2)cc1,single thiophene C-H; AB-type,no,no,timeout,timeout,no route within the time limit
+C034203,Oxidative (FeCl3),n/a,,backbone bonds are not thiophene-thiophene,,,,,
+C034203,Friedel-Crafts acylation,n/a,,aryl-C(=S) bond not made by acylation,,,,,
+C002633,Suzuki,dibromide,Brc1ccc(C(=O)c2ccc(C(=O)c3ccc(C(=O)c4ccc(Br)s4)s3)s2)s1,,no,yes,3,2,thiophene-2-carbonyl chloride; NBS; dithienyl ketone; 5-bromothiophene-2-carbonyl chloride
+C002633,Suzuki,bis-boronate,c1(B9OC(C)(C)C(C)(C)O9)ccc(B8OC(C)(C)C(C)(C)O8)s1,,no,yes,2,1,"thiophene-2,5-diboronic acid; pinacol"
+C002633,Stille,dibromide,Brc1ccc(C(=O)c2ccc(C(=O)c3ccc(C(=O)c4ccc(Br)s4)s3)s2)s1,,no,yes,3,2,thiophene-2-carbonyl chloride; NBS; dithienyl ketone; 5-bromothiophene-2-carbonyl chloride
+C002633,Stille,bis-stannane,c1([Sn](C)(C)C)ccc([Sn](C)(C)C)s1,,no,yes,2,1,thiophene; Me3SnCl
+C002633,DArP,dibromide,Brc1ccc(C(=O)c2ccc(C(=O)c3ccc(C(=O)c4ccc(Br)s4)s3)s2)s1,,no,yes,3,2,thiophene-2-carbonyl chloride; NBS; dithienyl ketone; 5-bromothiophene-2-carbonyl chloride
+C002633,DArP,C-H partner,c1cccs1,,yes,yes,0,0,in stock
+C002633,Oxidative (FeCl3),monomer,c1ccc(-c2ccc(C(=O)c3ccc(C(=O)c4ccc(C(=O)c5cccs5)s4)s3)s2)s1,three ketones make it very electron-poor,no,yes,3,2,thiophene-2-carbonyl chloride; SOCl2; dithienyl ketone; bithiophene carboxylic acid
+C002633,Friedel-Crafts acylation,AB monomer,O=C(Cl)c1ccc(C(=O)c2ccc(C(=O)c3ccc(-c4ccc(-c5cccs5)s4)s3)s2)s1,,no,yes,6,5,ethyl chloroformate; thiophene-2-carbonyl chloride; SOCl2; bithiophene boronic acid; 2-bromothiophene
+C005824,Suzuki,dibromide,Brc1ccc(C2=C3OCCOC3=C(c3ccc(Br)s3)S2(=O)=O)s1,,no,no,5,7,thienyl-EDOT; NBS; mCPBA (oxidation to sulfone) - not closed to stock
+C005824,Suzuki,bis-boronate,c1(B9OC(C)(C)C(C)(C)O9)ccc(C(=O)c2ccc(-c3ccc(B8OC(C)(C)C(C)(C)O8)cc3)cc2)s1,,no,yes,3,2,4-bromobenzoyl chloride; 4-bromophenylboronic acid; thienyl-Bpin; pinacol
+C005824,Stille,dibromide,Brc1ccc(C2=C3OCCOC3=C(c3ccc(Br)s3)S2(=O)=O)s1,,no,no,5,7,thienyl-EDOT; NBS; mCPBA (oxidation to sulfone) - not closed to stock
+C005824,Stille,bis-stannane,c1([Sn](C)(C)C)ccc(C(=O)c2ccc(-c3ccc([Sn](C)(C)C)cc3)cc2)s1,,no,yes,5,4,Me3SnCl; SOCl2; thiophene; dibromobenzene; 4-iodobenzoic acid
+C005824,DArP,dibromide,Brc1ccc(C2=C3OCCOC3=C(Br)S2(=O)=O)s1,cut T1-T2 and T3-D instead,no,yes,3,2,bromo-EDOT; NBS; mCPBA; 5-bromothienylboronic acid
+C005824,DArP,C-H partner,O=C(c1ccc(-c2ccc(-c3cccs3)cc2)cc1)c1cccs1,,no,yes,2,1,4-bromobenzoyl chloride; thienylphenylboronic acid; thiophene
+C005824,Oxidative (FeCl3),monomer,O=C(c1ccc(-c2ccc(-c3ccc(C4=C5OCCOC5=C(c5cccs5)S4(=O)=O)s3)cc2)cc1)c1cccs1,sulfone and ketone ends are electron-poor,no,no,10,7,not closed to stock
+C005824,Friedel-Crafts acylation,AB monomer,O=C(Cl)c1ccc(-c2ccc(-c3ccc(C4=C5OCCOC5=C(c5ccc(-c6cccs6)s5)S4(=O)=O)s3)cc2)cc1,,no,no,timeout,timeout,no route within the time limit
+C036107,Suzuki,dibromide,Brc1cnc2ccc(-c3ccc4nc(Br)cnc4c3)cc2n1,,no,no,4,7,bromoquinoxaline; glyoxal; iodo-diamine - not closed to stock
+C036107,Suzuki,bis-boronate,c1(B9OC(C)(C)C(C)(C)O9)ccc(-c2nc3cc4nc(-c5ccc(B8OC(C)(C)C(C)(C)O8)cc5)oc4cc3o2)cc1,,no,no,6,7,nitro-aminoresorcinol; bromobenzoyl chlorides; B2pin2 - not closed to stock
+C036107,Stille,dibromide,Brc1cnc2ccc(-c3ccc4nc(Br)cnc4c3)cc2n1,,no,no,4,7,bromoquinoxaline; glyoxal; iodo-diamine - not closed to stock
+C036107,Stille,bis-stannane,c1([Sn](C)(C)C)ccc(-c2nc3cc4nc(-c5ccc([Sn](C)(C)C)cc5)oc4cc3o2)cc1,,no,yes,8,6,Me3SnCl; nitroaminoresorcinol; 4-bromobenzoyl chloride; methyl 4-bromobenzoate
+C036107,DArP,n/a,,no activated heteroaryl C-H at the coupling positions,,,,,
+C036107,Oxidative (FeCl3),n/a,,backbone bonds are not thiophene-thiophene,,,,,
+C036107,"Polycondensation (PPA, benzobisoxazole)",diamine,Nc1cc(N)c(O)cc1O,classic PBO-type route; forms both oxazole rings,yes,yes,0,0,in stock
+C036107,"Polycondensation (PPA, benzobisoxazole)",diacid,OC(=O)c1ccc(-c2cnc3ccc(-c4ccc5nc(-c6ccc(C(=O)O)cc6)cnc5c4)cc3n2)cc1,,no,no,4,7,not closed to stock

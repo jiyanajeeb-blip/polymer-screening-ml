@@ -1,0 +1,7 @@
+Property,Compared,"RMSE change (eV, negative = better)",Change (%),Better than A in folds,p-value
+Ei,B vs A,-0.0066,-1.4,15/25,0.2751842737197876
+Ei,C via A vs A,0.0621,13.0,5/25,8.803606033325195e-05
+Ei,C via B vs A,0.0533,11.1,4/25,0.0001398921012878418
+Eea,B vs A,-0.0109,-2.9,17/25,0.06670159101486206
+Eea,C via A vs A,0.1257,33.8,0/25,5.960464477539063e-08
+Eea,C via B vs A,0.1185,31.8,0/25,5.960464477539063e-08

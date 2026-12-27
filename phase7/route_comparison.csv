@@ -1,0 +1,36 @@
+candidate,route,monomers_solved,hardest_monomer_score,total_monomer_steps,polymerisation_step,emulsion,note
+C001572,Suzuki,2/2,1,4,good,yes (miniemulsion),thienyl boronates can protodeboronate; Pd catalyst
+C001572,Stille,2/2,1,4,good,no,standard for thiophene polymers; toxic tin by-products
+C001572,DArP,2/2,1,2,fair,no,fewer steps; risk of beta-coupling and homocoupling defects
+C001572,Oxidative (FeCl3),1/1,3,4,poor,no,electron-poor ketone end slows oxidation; needs electron-rich monomers; ketone/sulfone ends oxidise poorly; regiorandom
+C001572,Friedel-Crafts acylation,1/1,4,5,fair,no,Lewis acid can attack oligothiophenes; good for aryl ketone links
+C001594,Suzuki,2/2,1,4,good,yes (miniemulsion),thienyl boronates can protodeboronate; Pd catalyst
+C001594,Stille,2/2,1,4,good,no,standard for thiophene polymers; toxic tin by-products
+C001594,DArP,2/2,1,2,fair,no,fewer steps; risk of beta-coupling and homocoupling defects
+C001594,Oxidative (FeCl3),1/1,2,3,poor,no,thiazole/ketone end electron-poor; needs electron-rich monomers; ketone/sulfone ends oxidise poorly; regiorandom
+C001594,Friedel-Crafts acylation,1/1,3,4,fair,no,Lewis acid can attack oligothiophenes; good for aryl ketone links
+C005102,Suzuki,2/2,2,4,good,yes (miniemulsion),"thioketone: make as ketone, thionate (Lawesson) after polymerization; thienyl boronates can protodeboronate; Pd catalyst"
+C005102,Stille,2/2,2,5,good,no,standard for thiophene polymers; toxic tin by-products
+C005102,DArP,0/1,timeout,-,fair,no,single thiophene C-H; AB-type; fewer steps; risk of beta-coupling and homocoupling defects
+C005102,Oxidative (FeCl3),n/a,n/a,n/a,not applicable,-,backbone bonds are not thiophene-thiophene
+C005102,Friedel-Crafts acylation,n/a,n/a,n/a,not applicable,-,aryl-C(=S) bond not made by acylation
+C034203,Suzuki,2/2,2,4,good,yes (miniemulsion),"thioketone: make as ketone, thionate after polymerization; thienyl boronates can protodeboronate; Pd catalyst"
+C034203,Stille,2/2,2,5,good,no,standard for thiophene polymers; toxic tin by-products
+C034203,DArP,0/1,timeout,-,fair,no,single thiophene C-H; AB-type; fewer steps; risk of beta-coupling and homocoupling defects
+C034203,Oxidative (FeCl3),n/a,n/a,n/a,not applicable,-,backbone bonds are not thiophene-thiophene
+C034203,Friedel-Crafts acylation,n/a,n/a,n/a,not applicable,-,aryl-C(=S) bond not made by acylation
+C002633,Suzuki,2/2,2,5,good,yes (miniemulsion),thienyl boronates can protodeboronate; Pd catalyst
+C002633,Stille,2/2,2,5,good,no,standard for thiophene polymers; toxic tin by-products
+C002633,DArP,2/2,2,3,fair,no,fewer steps; risk of beta-coupling and homocoupling defects
+C002633,Oxidative (FeCl3),1/1,2,3,poor,no,three ketones make it very electron-poor; needs electron-rich monomers; ketone/sulfone ends oxidise poorly; regiorandom
+C002633,Friedel-Crafts acylation,1/1,5,6,fair,no,Lewis acid can attack oligothiophenes; good for aryl ketone links
+C005824,Suzuki,1/2,7,8,good,yes (miniemulsion),thienyl boronates can protodeboronate; Pd catalyst
+C005824,Stille,1/2,7,10,good,no,standard for thiophene polymers; toxic tin by-products
+C005824,DArP,2/2,2,5,fair,no,cut T1-T2 and T3-D instead; fewer steps; risk of beta-coupling and homocoupling defects
+C005824,Oxidative (FeCl3),0/1,7,10,poor,no,sulfone and ketone ends are electron-poor; needs electron-rich monomers; ketone/sulfone ends oxidise poorly; regiorandom
+C005824,Friedel-Crafts acylation,0/1,timeout,-,fair,no,Lewis acid can attack oligothiophenes; good for aryl ketone links
+C036107,Suzuki,0/2,7,10,good,yes (miniemulsion),thienyl boronates can protodeboronate; Pd catalyst
+C036107,Stille,1/2,7,12,good,no,standard for thiophene polymers; toxic tin by-products
+C036107,DArP,n/a,n/a,n/a,not applicable,-,no activated heteroaryl C-H at the coupling positions
+C036107,Oxidative (FeCl3),n/a,n/a,n/a,not applicable,-,backbone bonds are not thiophene-thiophene
+C036107,"Polycondensation (PPA, benzobisoxazole)",1/2,7,4,good,no,"classic PBO-type route; forms both oxazole rings; classic PBO chemistry; poorly soluble polymer, hot PPA"

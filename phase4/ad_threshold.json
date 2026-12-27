@@ -1,0 +1,9 @@
+{
+ "similarity_threshold": 0.6,
+ "per_property": {
+  "Egc": 0.6,
+  "Ei": 0.4,
+  "Eea": 0.4
+ },
+ "rule": "max(lowest bin from which all higher bins have RMSE <= 1.25 x RMSE of the most similar half, 5th percentile of random-fold test similarities)"
+}

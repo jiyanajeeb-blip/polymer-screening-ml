@@ -1,0 +1,9 @@
+errors,scale,oxide,point passes (8000),P>=0.5 (8000),P>=0.8 (8000),share of point passes more likely to fail,point passes (filtered),P>=0.5 (filtered),max P
+Gaussian,DFT scale,ZnO,846,253,6,0.701,30,13,0.898
+Gaussian,DFT scale,TiO2,783,219,6,0.72,24,11,0.898
+Gaussian,HOPV15 offsets,ZnO,1425,520,43,0.635,37,15,1.0
+Gaussian,HOPV15 offsets,TiO2,1350,474,41,0.649,35,14,1.0
+Empirical,DFT scale,ZnO,846,215,3,0.746,30,14,0.858
+Empirical,DFT scale,TiO2,783,189,3,0.759,24,11,0.857
+Empirical,HOPV15 offsets,ZnO,1425,462,34,0.676,37,15,0.983
+Empirical,HOPV15 offsets,TiO2,1350,426,32,0.684,35,15,0.983

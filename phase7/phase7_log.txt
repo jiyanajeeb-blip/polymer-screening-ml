@@ -1,0 +1,19 @@
+Phase 7 run: 2026-11-09T10:43:17 | edges {'ZnO': {'EA': (3.6, 4.1), 'IE': (7.4, 7.82)}, 'TiO2': {'IE': (7.25, 7.96), 'gap': 3.2}} | optical window (1.8, 2.5)
+Error correlations from 1575 out-of-fold triples: Egc–Ei +0.39, Egc–Eea -0.28, Ei–Eea +0.19
+HOPV15 polymers: 220 (HOMO 197, LUMO 185, optical gap 174)
+Chain-end rule used: {'thiophene-type alpha C-H': 128, 'aromatic C-H': 92}
+HOPV15 Egc: similarity median 0.31; inside domain 0.9%
+HOPV15 Ei: similarity median 0.23; inside domain 2.7%
+HOPV15 Eea: similarity median 0.23; inside domain 2.7%
+HOPV15 Egc → measured optical gap: n=174, Spearman 0.19 (inside domain: –, n=1), CV RMSE linear 0.256 vs offset 0.397 vs mean 0.262 (-2.1%)
+HOPV15 Ei → measured −HOMO: n=197, Spearman 0.08 (inside domain: 0.06, n=6), CV RMSE linear 0.236 vs offset 0.294 vs mean 0.236 (+0.0%)
+HOPV15 Eea → measured −LUMO: n=185, Spearman 0.11 (inside domain: 0.89, n=6), CV RMSE linear 0.308 vs offset 0.522 vs mean 0.308 (-0.0%)
+ZnO | 1. As Phase 5b (independent, fixed edges) | P≥0.5: 13 | P≥0.8: 1 | max 0.85
+ZnO | 2. + correlated errors (7a) | P≥0.5: 12 | P≥0.8: 1 | max 0.85
+ZnO | 3. + band-edge ranges (7b) | P≥0.5: 2 | P≥0.8: 1 | max 0.84
+ZnO | 4. + experimental scale via HOPV15 (7d) | P≥0.5: 0 | P≥0.8: 0 | max 0.46
+TiO2 | 1. As Phase 5b (independent, fixed edges) | P≥0.5: 11 | P≥0.8: 1 | max 0.85
+TiO2 | 2. + correlated errors (7a) | P≥0.5: 12 | P≥0.8: 1 | max 0.85
+TiO2 | 3. + band-edge ranges (7b) | P≥0.5: 17 | P≥0.8: 1 | max 0.85
+TiO2 | 4. + experimental scale via HOPV15 (7d) | P≥0.5: 31 | P≥0.8: 0 | max 0.65
+Phase 7 complete.

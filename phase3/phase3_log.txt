@@ -1,0 +1,54 @@
+Phase 3 run: 2026-11-08T21:53:12 | SEED = 42 | REPEATS = 5 | KS = [8, 20, 50] | INNER = 3
+Band gap model from Phase 2: CatBoost | k = 100 | tuned params: None
+Ei: 333 development polymers
+Eea: 331 development polymers
+Polymers with Ei or Eea: 333 | with Egc: 3041
+random  repeat 0 fold 0 done in   217 s | total   3.6 min
+random  repeat 0 fold 1 done in   219 s | total   7.3 min
+random  repeat 0 fold 2 done in   227 s | total  11.0 min
+random  repeat 0 fold 3 done in   226 s | total  14.8 min
+random  repeat 0 fold 4 done in   219 s | total  18.5 min
+random  repeat 1 fold 0 done in   215 s | total  22.0 min
+random  repeat 1 fold 1 done in   216 s | total  25.6 min
+random  repeat 1 fold 2 done in   218 s | total  29.3 min
+random  repeat 1 fold 3 done in   219 s | total  32.9 min
+random  repeat 1 fold 4 done in   217 s | total  36.5 min
+random  repeat 2 fold 0 done in   219 s | total  40.2 min
+random  repeat 2 fold 1 done in   232 s | total  44.1 min
+random  repeat 2 fold 2 done in   233 s | total  47.9 min
+random  repeat 2 fold 3 done in   215 s | total  51.5 min
+random  repeat 2 fold 4 done in   220 s | total  55.2 min
+random  repeat 3 fold 0 done in   214 s | total  58.8 min
+random  repeat 3 fold 1 done in   220 s | total  62.4 min
+random  repeat 3 fold 2 done in   217 s | total  66.0 min
+random  repeat 3 fold 3 done in   228 s | total  69.8 min
+random  repeat 3 fold 4 done in   231 s | total  73.7 min
+random  repeat 4 fold 0 done in   240 s | total  77.7 min
+random  repeat 4 fold 1 done in   226 s | total  81.4 min
+random  repeat 4 fold 2 done in   217 s | total  85.1 min
+random  repeat 4 fold 3 done in   226 s | total  88.8 min
+random  repeat 4 fold 4 done in   232 s | total  92.7 min
+cluster repeat 0 fold 0 done in   219 s | total  96.3 min
+cluster repeat 0 fold 1 done in   232 s | total 100.2 min
+cluster repeat 0 fold 2 done in   230 s | total 104.0 min
+cluster repeat 0 fold 3 done in   216 s | total 107.6 min
+cluster repeat 0 fold 4 done in   215 s | total 111.2 min
+Main evaluation finished.
+Best Ei A: ('CatBoost', 50)
+Best Ei B: ('Random forest', 50)
+Best Ei C via A: ('Random forest', 50)
+Best Ei C via B: ('Random forest', 20)
+Best Eea A: ('CatBoost', 50)
+Best Eea B: ('Gaussian process', 50)
+Best Eea C via A: ('Gaussian process', 50)
+Best Eea C via B: ('Gaussian process', 50)
+Approach A: predicted Ei − Eea − predicted Egc: median |difference| 0.244 eV; 19.4% of predictions differ by more than 0.5 eV
+Learning curve fold 0 done
+Learning curve fold 1 done
+Learning curve fold 2 done
+Learning curve fold 3 done
+Learning curve fold 4 done
+Ei: lowest random-fold RMSE with approach B (0.472 eV)
+Eea: lowest random-fold RMSE with approach B (0.361 eV)
+Saved final models: ['Eea_A', 'Eea_B', 'Ei_A', 'Ei_B'] | best approach: {'Ei': 'B', 'Eea': 'B'}
+Phase 3 complete.

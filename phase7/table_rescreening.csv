@@ -1,0 +1,9 @@
+Oxide,Setting,Probability ≥ 0.5,Probability ≥ 0.8,Highest probability
+ZnO,"1. As Phase 5b (independent, fixed edges)",13,1,0.85
+ZnO,2. + correlated errors (7a),12,1,0.85
+ZnO,3. + band-edge ranges (7b),2,1,0.84
+ZnO,4. + experimental scale via HOPV15 (7d),0,0,0.46
+TiO2,"1. As Phase 5b (independent, fixed edges)",11,1,0.85
+TiO2,2. + correlated errors (7a),12,1,0.85
+TiO2,3. + band-edge ranges (7b),17,1,0.85
+TiO2,4. + experimental scale via HOPV15 (7d),31,0,0.65

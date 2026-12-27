@@ -1,0 +1,22 @@
+Phase 5 run: 2026-11-09T08:42:58 | oxides {'ZnO': {'EA': 4.1, 'IE': 7.4}, 'TiO2': {'EA': 4.05, 'IE': 7.25}} | window (1.8, 2.5) | offset 0.3 | SA max 6.0 | pairs 40000
+Domain thresholds: {'Egc': 0.6, 'Ei': 0.4, 'Eea': 0.4}
+Models: {'Egc': 'CatBoost, k = 100', 'Ei': 'approach B: Random forest, k = 50', 'Eea': 'approach B: Gaussian process, k = 50'}
+Parents: 240 aromatic Ei/Eea polymers, 1781 aromatic band gap polymers
+Generated in 52 s: {'Pairs tried': 40000, 'Valid joins': 39937, 'New and unique': 39931}
+SA score: median 2.80, ≤ 6.0: 100.0%
+  inside Egc domain (≥ 0.6): 33.7%
+  inside Ei domain (≥ 0.4): 78.1%
+  inside Eea domain (≥ 0.4): 78.1%
+Inside all three domains: 8422
+Descriptors needed: 142; found in Mordred: 142
+Sampled 8000 of 8422 in-domain candidates for description
+Mordred done in 25.8 min for 8000 candidates
+Predicted Egc median 3.03 eV (range 1.23–5.07); Ei median 5.62; Eea median 2.98
+|Ei − Eea − Egc| > 0.5 eV for 51.6% of candidates (reported, not filtered)
+ZnO: pass on point predictions 846; probability ≥ 0.5: 253; ≥ 0.8: 7; in both point and ≥ 0.5: 253
+TiO2: pass on point predictions 783; probability ≥ 0.5: 221; ≥ 0.8: 6; in both point and ≥ 0.5: 221
+ZnO: top-30 overlap between point ranking and probability ranking: 1/30; point top 30 median probability 0.46
+TiO2: top-30 overlap between point ranking and probability ranking: 2/30; point top 30 median probability 0.47
+Candidates on both shortlists: 29/30
+With the stricter SA ≤ 4.5: {'ZnO': 253, 'TiO2': 221}
+Phase 5 complete.

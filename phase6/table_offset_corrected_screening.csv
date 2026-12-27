@@ -1,0 +1,5 @@
+Oxide,Criteria,"Band gap window (model scale, eV)",EA / IE used (eV),Probability ≥ 0.5,Probability ≥ 0.8
+ZnO,As screened (Phase 5b),1.80–2.50,4.10 / 7.40,13,1
+ZnO,Offset-corrected,2.31–3.01,3.52 / 7.41,12,0
+TiO2,As screened (Phase 5b),1.80–2.50,4.05 / 7.25,11,1
+TiO2,Offset-corrected,2.31–3.01,3.47 / 7.26,11,0

@@ -1,0 +1,5 @@
+property,method,n,spearman,pearson,LOO_RMSE,mean_baseline_RMSE
+IP / -HOMO,g-xTB,6,0.31,0.28,0.57,0.33
+IP / -HOMO,ML model,6,0.09,0.05,0.52,0.33
+EA / -LUMO,g-xTB,6,0.94,0.84,0.36,0.46
+EA / -LUMO,ML model,6,0.77,0.59,0.58,0.46

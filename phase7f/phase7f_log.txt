@@ -1,0 +1,12 @@
+Phase 7f run: 2026-11-09T11:03:42 | polymers 220 | {'optical_gap': 174, 'Ei_exp': 197, 'Eea_exp': 185}
+Descriptors: 1613 computed, 1207 kept after cleaning; polymers parsed: 220
+optical gap: done (174 polymers) | 15.8 min
+−HOMO: done (197 polymers) | 33.1 min
+−LUMO: done (185 polymers) | 48.6 min
+optical gap: best CatBoost, k = 50 RMSE 0.166 ± 0.030, R² 0.57 ± 0.12; mean baseline 0.260 ± 0.043 (-36.3%, better in 25/25, p = 6e-08); + DFT predictions 0.165 (p = 0.3)
+−HOMO: best Gaussian process, k = 50 RMSE 0.192 ± 0.036, R² 0.28 ± 0.19; mean baseline 0.233 ± 0.036 (-17.5%, better in 23/25, p = 6e-07); + DFT predictions 0.193 (p = 0.4)
+−LUMO: best CatBoost, k = 50 RMSE 0.221 ± 0.025, R² 0.45 ± 0.14; mean baseline 0.306 ± 0.028 (-27.9%, better in 25/25, p = 6e-08); + DFT predictions 0.222 (p = 0.4)
+optical gap: learning curve RMSE 0.221 → 0.166 eV from 35 to 139 polymers; last step -0.042 eV per 100 polymers
+−HOMO: learning curve RMSE 0.227 → 0.194 eV from 40 to 158 polymers; last step -0.031 eV per 100 polymers
+−LUMO: learning curve RMSE 0.281 → 0.223 eV from 37 to 148 polymers; last step -0.041 eV per 100 polymers
+Phase 7f complete.

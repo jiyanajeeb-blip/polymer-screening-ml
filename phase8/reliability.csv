@@ -1,0 +1,5 @@
+split,model,n,Brier,ECE,predicted P>=0.5: mean P,observed hit rate,n P>=0.5
+random,Gaussian,4608,0.1313,0.0302,0.673,0.61,461
+random,Empirical,4608,0.1311,0.0241,0.673,0.618,422
+cluster,Gaussian,915,0.1374,0.0307,0.628,0.621,66
+cluster,Empirical,915,0.1384,0.0354,0.636,0.609,64

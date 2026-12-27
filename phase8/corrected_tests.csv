@@ -1,0 +1,28 @@
+family,comparison,J,RMSE new,RMSE ref,mean diff (eV),CI low,CI high,p corrected,better folds,p Holm
+band gap (cluster),CatBoost k=100 vs Original study (CatBoost defaults),5,0.5728,0.8023,-0.2294,-0.3383,-0.1206,0.0042,5/5,0.0042
+band gap (cluster),CatBoost k=100 vs Mean baseline,5,0.5728,1.5713,-0.9985,-1.2324,-0.7646,0.0003,5/5,0.0006
+band gap (random),CatBoost k=100 vs Original study (CatBoost defaults),25,0.5266,0.7438,-0.2171,-0.2375,-0.1967,0.0,25/25,0.0
+band gap (random),CatBoost k=100 vs Mean baseline,25,0.5266,1.5642,-1.0376,-1.078,-0.9972,0.0,25/25,0.0
+transfer Ei,B vs A,25,0.4717,0.4783,-0.0066,-0.0356,0.0224,0.6435,15/25,0.6435
+transfer Ei,C via A vs A,25,0.5404,0.4783,0.0621,-0.0103,0.1346,0.0895,5/25,0.2655
+transfer Ei,C via B vs A,25,0.5316,0.4783,0.0533,-0.0087,0.1153,0.0885,4/25,0.2655
+transfer Eea,B vs A,25,0.3612,0.3721,-0.0109,-0.0432,0.0213,0.4914,17/25,0.4914
+transfer Eea,C via A vs A,25,0.4978,0.3721,0.1257,0.042,0.2093,0.0049,0/25,0.0125
+transfer Eea,C via B vs A,25,0.4906,0.3721,0.1185,0.0412,0.1957,0.0042,0/25,0.0125
+learning curve Ei,B vs A at 25%,15,0.5737,0.5889,-0.0151,-0.1021,0.0718,0.7144,10/15,1.0
+learning curve Ei,B vs A at 50%,15,0.5298,0.5314,-0.0017,-0.043,0.0397,0.9324,10/15,1.0
+learning curve Ei,B vs A at 75%,15,0.5059,0.5064,-0.0005,-0.0321,0.0311,0.9747,10/15,1.0
+learning curve Ei,B vs A at 100%,5,0.4766,0.4821,-0.0055,-0.0264,0.0154,0.505,4/5,1.0
+learning curve Eea,B vs A at 25%,15,0.4827,0.5561,-0.0734,-0.2572,0.1105,0.4063,11/15,0.7197
+learning curve Eea,B vs A at 50%,15,0.3929,0.459,-0.0661,-0.1375,0.0053,0.067,14/15,0.2679
+learning curve Eea,B vs A at 75%,15,0.3588,0.3887,-0.0299,-0.0821,0.0223,0.2399,13/15,0.7197
+learning curve Eea,B vs A at 100%,5,0.3543,0.3777,-0.0233,-0.0789,0.0322,0.3083,4/5,0.7197
+direct models vs mean (random folds),optical_gap: CatBoost k=50,25,0.1656,0.2602,-0.0946,-0.1277,-0.0615,0.0,25/25,0.0
+DFT predictions as extra features,optical_gap: CatBoost k=50 + DFT vs without,25,0.1651,0.1656,-0.0006,-0.0113,0.0101,0.9137,15/25,1.0
+direct models vs mean (random folds),Ei_exp: Gaussian process k=50,25,0.1924,0.2334,-0.0409,-0.0729,-0.0089,0.0143,23/25,0.0143
+DFT predictions as extra features,Ei_exp: Gaussian process k=50 + DFT vs without,25,0.193,0.1924,0.0005,-0.003,0.004,0.7649,11/25,1.0
+direct models vs mean (random folds),Eea_exp: CatBoost k=50,25,0.2207,0.306,-0.0854,-0.1225,-0.0482,0.0001,25/25,0.0002
+DFT predictions as extra features,Eea_exp: CatBoost k=50 + DFT vs without,25,0.222,0.2207,0.0014,-0.0067,0.0095,0.7283,10/25,1.0
+"direct models vs mean (publication-grouped, unique folds)",optical_gap: CatBoost k=50 (pre-specified),21,0.1931,0.2218,-0.0287,-0.0699,0.0125,0.1616,16/21,0.3232
+"direct models vs mean (publication-grouped, unique folds)",Ei_exp: CatBoost k=50 (pre-specified),25,0.2108,0.2318,-0.021,-0.0394,-0.0026,0.0268,23/25,0.0804
+"direct models vs mean (publication-grouped, unique folds)",Eea_exp: CatBoost k=50 (pre-specified),21,0.2926,0.3074,-0.0147,-0.043,0.0135,0.2889,14/21,0.3232

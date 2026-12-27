@@ -1,0 +1,24 @@
+Phase 7g run: 2026-11-09T13:15:56 | polymers 220 from 60 publications; largest 47; polymers sharing a publication 191
+Descriptors kept: 1207
+  optical gap repeat 0: fold sizes [32, 33, 33, 43, 33]
+  optical gap repeat 1: fold sizes [33, 33, 32, 43, 33]
+  optical gap repeat 2: fold sizes [43, 32, 33, 33, 33]
+  optical gap repeat 3: fold sizes [33, 32, 43, 33, 33]
+  optical gap repeat 4: fold sizes [32, 33, 33, 33, 43]
+optical gap: done | 6.5 min
+  −HOMO repeat 0: fold sizes [40, 39, 39, 40, 39]
+  −HOMO repeat 1: fold sizes [39, 40, 40, 39, 39]
+  −HOMO repeat 2: fold sizes [39, 39, 40, 39, 40]
+  −HOMO repeat 3: fold sizes [39, 39, 40, 39, 40]
+  −HOMO repeat 4: fold sizes [40, 39, 39, 40, 39]
+−HOMO: done | 13.7 min
+  −LUMO repeat 0: fold sizes [37, 37, 37, 37, 37]
+  −LUMO repeat 1: fold sizes [37, 37, 37, 37, 37]
+  −LUMO repeat 2: fold sizes [37, 37, 37, 37, 37]
+  −LUMO repeat 3: fold sizes [37, 37, 37, 37, 37]
+  −LUMO repeat 4: fold sizes [37, 37, 37, 37, 37]
+−LUMO: done | 19.8 min
+optical gap: random folds 0.166 eV (-36.3% vs mean) | publication-grouped CatBoost, k = 50 0.213 ± 0.078 eV vs mean 0.248 ± 0.076 (-14.1%, better in 20/25, p = 0.00054)
+−HOMO: random folds 0.192 eV (-17.5% vs mean) | publication-grouped CatBoost, k = 50 0.211 ± 0.037 eV vs mean 0.232 ± 0.043 (-9.1%, better in 23/25, p = 8.2e-06)
+−LUMO: random folds 0.221 eV (-27.9% vs mean) | publication-grouped Random forest, k = 50 0.289 ± 0.067 eV vs mean 0.310 ± 0.073 (-6.9%, better in 19/25, p = 0.0029)
+Phase 7g complete.

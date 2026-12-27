@@ -1,0 +1,65 @@
+Phase 8 run: 2026-11-27T08:42:13
+optical_gap: grouped mean per-fold R2 -0.04 (median 0.22)
+Ei_exp: grouped mean per-fold R2 0.13 (median 0.12)
+Eea_exp: grouped mean per-fold R2 -0.15 (median -0.02)
+[band gap (cluster)] CatBoost k=100 vs Original study (CatBoost defaults): 0.573 vs 0.802 eV, diff -0.229 (95% CI -0.338 to -0.121), p = 0.0042, Holm 0.0042, better 5/5
+[band gap (cluster)] CatBoost k=100 vs Mean baseline: 0.573 vs 1.571 eV, diff -0.999 (95% CI -1.232 to -0.765), p = 0.0003, Holm 0.0006, better 5/5
+[band gap (random)] CatBoost k=100 vs Original study (CatBoost defaults): 0.527 vs 0.744 eV, diff -0.217 (95% CI -0.237 to -0.197), p = 0, Holm 0, better 25/25
+[band gap (random)] CatBoost k=100 vs Mean baseline: 0.527 vs 1.564 eV, diff -1.038 (95% CI -1.078 to -0.997), p = 0, Holm 0, better 25/25
+[transfer Ei] B vs A: 0.472 vs 0.478 eV, diff -0.007 (95% CI -0.036 to +0.022), p = 0.64, Holm 0.64, better 15/25
+[transfer Ei] C via A vs A: 0.540 vs 0.478 eV, diff +0.062 (95% CI -0.010 to +0.135), p = 0.089, Holm 0.27, better 5/25
+[transfer Ei] C via B vs A: 0.532 vs 0.478 eV, diff +0.053 (95% CI -0.009 to +0.115), p = 0.088, Holm 0.27, better 4/25
+[transfer Eea] B vs A: 0.361 vs 0.372 eV, diff -0.011 (95% CI -0.043 to +0.021), p = 0.49, Holm 0.49, better 17/25
+[transfer Eea] C via A vs A: 0.498 vs 0.372 eV, diff +0.126 (95% CI +0.042 to +0.209), p = 0.0049, Holm 0.013, better 0/25
+[transfer Eea] C via B vs A: 0.491 vs 0.372 eV, diff +0.118 (95% CI +0.041 to +0.196), p = 0.0042, Holm 0.013, better 0/25
+[learning curve Ei] B vs A at 25%: 0.574 vs 0.589 eV, diff -0.015 (95% CI -0.102 to +0.072), p = 0.71, Holm 1, better 10/15
+[learning curve Ei] B vs A at 50%: 0.530 vs 0.531 eV, diff -0.002 (95% CI -0.043 to +0.040), p = 0.93, Holm 1, better 10/15
+[learning curve Ei] B vs A at 75%: 0.506 vs 0.506 eV, diff -0.001 (95% CI -0.032 to +0.031), p = 0.97, Holm 1, better 10/15
+[learning curve Ei] B vs A at 100%: 0.477 vs 0.482 eV, diff -0.005 (95% CI -0.026 to +0.015), p = 0.51, Holm 1, better 4/5
+[learning curve Eea] B vs A at 25%: 0.483 vs 0.556 eV, diff -0.073 (95% CI -0.257 to +0.111), p = 0.41, Holm 0.72, better 11/15
+[learning curve Eea] B vs A at 50%: 0.393 vs 0.459 eV, diff -0.066 (95% CI -0.138 to +0.005), p = 0.067, Holm 0.27, better 14/15
+[learning curve Eea] B vs A at 75%: 0.359 vs 0.389 eV, diff -0.030 (95% CI -0.082 to +0.022), p = 0.24, Holm 0.72, better 13/15
+[learning curve Eea] B vs A at 100%: 0.354 vs 0.378 eV, diff -0.023 (95% CI -0.079 to +0.032), p = 0.31, Holm 0.72, better 4/5
+[direct models vs mean (random folds)] optical_gap: CatBoost k=50: 0.166 vs 0.260 eV, diff -0.095 (95% CI -0.128 to -0.061), p = 0, Holm 0, better 25/25
+[DFT predictions as extra features] optical_gap: CatBoost k=50 + DFT vs without: 0.165 vs 0.166 eV, diff -0.001 (95% CI -0.011 to +0.010), p = 0.91, Holm 1, better 15/25
+[direct models vs mean (random folds)] Ei_exp: Gaussian process k=50: 0.192 vs 0.233 eV, diff -0.041 (95% CI -0.073 to -0.009), p = 0.014, Holm 0.014, better 23/25
+[DFT predictions as extra features] Ei_exp: Gaussian process k=50 + DFT vs without: 0.193 vs 0.192 eV, diff +0.001 (95% CI -0.003 to +0.004), p = 0.76, Holm 1, better 11/25
+[direct models vs mean (random folds)] Eea_exp: CatBoost k=50: 0.221 vs 0.306 eV, diff -0.085 (95% CI -0.122 to -0.048), p = 0.0001, Holm 0.0002, better 25/25
+[DFT predictions as extra features] Eea_exp: CatBoost k=50 + DFT vs without: 0.222 vs 0.221 eV, diff +0.001 (95% CI -0.007 to +0.009), p = 0.73, Holm 1, better 10/25
+[direct models vs mean (publication-grouped, unique folds)] optical_gap: CatBoost k=50 (pre-specified): 0.193 vs 0.222 eV, diff -0.029 (95% CI -0.070 to +0.013), p = 0.16, Holm 0.32, better 16/21
+[direct models vs mean (publication-grouped, unique folds)] Ei_exp: CatBoost k=50 (pre-specified): 0.211 vs 0.232 eV, diff -0.021 (95% CI -0.039 to -0.003), p = 0.027, Holm 0.08, better 23/25
+[direct models vs mean (publication-grouped, unique folds)] Eea_exp: CatBoost k=50 (pre-specified): 0.293 vs 0.307 eV, diff -0.015 (95% CI -0.043 to +0.013), p = 0.29, Holm 0.32, better 14/21
+Adaptive quantiles: {'Egc': {'0.68': 1.403, '0.9': 2.609, '0.95': 3.332}, 'Ei': {'0.68': 1.243, '0.9': 2.185, '0.95': 2.87}, 'Eea': {'0.68': 1.311, '0.9': 2.461, '0.95': 3.049}} | 90/68 ratio (Gaussian 1.645): {'Egc': 1.86, 'Ei': 1.76, 'Eea': 1.88}
+Reliability [random, Gaussian]: Brier 0.1313, ECE 0.0302; among P>=0.5 (n=461) mean P 0.673 vs observed 0.61
+Reliability [random, Empirical]: Brier 0.1311, ECE 0.0241; among P>=0.5 (n=422) mean P 0.673 vs observed 0.618
+Reliability [cluster, Gaussian]: Brier 0.1374, ECE 0.0307; among P>=0.5 (n=66) mean P 0.628 vs observed 0.621
+Reliability [cluster, Empirical]: Brier 0.1384, ECE 0.0354; among P>=0.5 (n=64) mean P 0.636 vs observed 0.609
+Probability ceiling for the band gap window at median sd 0.39 eV: 0.63
+Rescreen [Gaussian, DFT scale, ZnO]: point 846, P>=0.5 253, P>=0.8 6, more likely to fail 70%; filtered: point 30, P>=0.5 13; max P 0.898
+Rescreen [Gaussian, DFT scale, TiO2]: point 783, P>=0.5 219, P>=0.8 6, more likely to fail 72%; filtered: point 24, P>=0.5 11; max P 0.898
+Rescreen [Gaussian, HOPV15 offsets, ZnO]: point 1425, P>=0.5 520, P>=0.8 43, more likely to fail 64%; filtered: point 37, P>=0.5 15; max P 1.0
+Rescreen [Gaussian, HOPV15 offsets, TiO2]: point 1350, P>=0.5 474, P>=0.8 41, more likely to fail 65%; filtered: point 35, P>=0.5 14; max P 1.0
+Rescreen [Empirical, DFT scale, ZnO]: point 846, P>=0.5 215, P>=0.8 3, more likely to fail 75%; filtered: point 30, P>=0.5 14; max P 0.858
+Rescreen [Empirical, DFT scale, TiO2]: point 783, P>=0.5 189, P>=0.8 3, more likely to fail 76%; filtered: point 24, P>=0.5 11; max P 0.857
+Rescreen [Empirical, HOPV15 offsets, ZnO]: point 1425, P>=0.5 462, P>=0.8 34, more likely to fail 68%; filtered: point 37, P>=0.5 15; max P 0.983
+Rescreen [Empirical, HOPV15 offsets, TiO2]: point 1350, P>=0.5 426, P>=0.8 32, more likely to fail 68%; filtered: point 35, P>=0.5 15; max P 0.983
+AD [Egc, factor 1.1]: threshold 0.8 (rule 0.8, floor 0.368); RMSE in 0.337 / out 0.597; inside 28%
+AD [Egc, factor 1.25]: threshold 0.6 (rule 0.6, floor 0.368); RMSE in 0.403 / out 0.671; inside 57%
+AD [Egc, factor 1.5]: threshold 0.6 (rule 0.6, floor 0.368); RMSE in 0.403 / out 0.671; inside 57%
+AD [Ei, factor 1.1]: threshold 0.5 (rule 0.5, floor 0.375); RMSE in 0.448 / out 0.554; inside 72%
+AD [Ei, factor 1.25]: threshold 0.4 (rule 0.4, floor 0.375); RMSE in 0.47 / out 0.571; inside 91%
+AD [Ei, factor 1.5]: threshold 0.375 (rule 0.0, floor 0.375); RMSE in 0.479 / out 0.487; inside 95%
+AD [Eea, factor 1.1]: threshold 0.5 (rule 0.5, floor 0.374); RMSE in 0.328 / out 0.458; inside 72%
+AD [Eea, factor 1.25]: threshold 0.4 (rule 0.4, floor 0.374); RMSE in 0.347 / out 0.542; inside 91%
+AD [Eea, factor 1.5]: threshold 0.374 (rule 0.3, floor 0.374); RMSE in 0.358 / out 0.535; inside 95%
+Grouped learning curve: optical gap done
+Grouped learning curve: −HOMO done
+Grouped learning curve: −LUMO done
+Grouped LC [optical gap, Mean baseline]: n=44 RMSE 0.248; n=79 RMSE 0.254; n=117 RMSE 0.250; n=139 RMSE 0.248
+Grouped LC [optical gap, CatBoost]: n=44 RMSE 0.231; n=79 RMSE 0.228; n=117 RMSE 0.215; n=139 RMSE 0.213
+Grouped LC [−HOMO, Mean baseline]: n=48 RMSE 0.232; n=89 RMSE 0.232; n=124 RMSE 0.231; n=157 RMSE 0.232
+Grouped LC [−HOMO, CatBoost]: n=48 RMSE 0.237; n=89 RMSE 0.226; n=124 RMSE 0.217; n=157 RMSE 0.211
+Grouped LC [−LUMO, Mean baseline]: n=43 RMSE 0.341; n=81 RMSE 0.324; n=119 RMSE 0.313; n=148 RMSE 0.310
+Grouped LC [−LUMO, CatBoost]: n=43 RMSE 0.316; n=81 RMSE 0.300; n=119 RMSE 0.299; n=148 RMSE 0.292
+20k library, harmonised: median similarity 0.27 (was 0.22); >= 0.6: 0.2% (was 0.0%); max 1.00; paper top-30 range 0.24–0.40
+Phase 8 complete.

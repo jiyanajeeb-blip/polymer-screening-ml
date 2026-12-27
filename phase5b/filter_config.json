@@ -1,0 +1,13 @@
+{
+ "consistency_max": 0.5,
+ "funnel": {
+  "Described (Phase 5)": 8000,
+  "Conjugated backbone": 407,
+  "Conjugated and consistent": 109,
+  "ZnO: pass on point predictions": 30,
+  "ZnO: probability \u2265 0.5": 13,
+  "TiO2: pass on point predictions": 24,
+  "TiO2: probability \u2265 0.5": 11
+ },
+ "backbone_rule": "every atom on the shortest path between the two chain-end attachment atoms is aromatic or has a double/triple bond"
+}

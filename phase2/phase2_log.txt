@@ -1,0 +1,101 @@
+Phase 2 run: 2026-11-08T15:22:30 | SEED = 42 | REPEATS = 1 | KS = [8, 20, 50]
+Development polymers with Egc: 3041 | descriptors available: 475
+random  repeat 0 fold 0 done in   116 s | total   1.9 min
+random  repeat 0 fold 1 done in   119 s | total   3.9 min
+random  repeat 0 fold 2 done in   118 s | total   5.9 min
+random  repeat 0 fold 3 done in   138 s | total   8.2 min
+random  repeat 0 fold 4 done in   116 s | total  10.1 min
+cluster repeat 0 fold 0 done in   113 s | total  12.0 min
+cluster repeat 0 fold 1 done in   122 s | total  14.0 min
+cluster repeat 0 fold 2 done in   118 s | total  16.0 min
+cluster repeat 0 fold 3 done in   118 s | total  18.0 min
+cluster repeat 0 fold 4 done in   117 s | total  19.9 min
+Main evaluation finished.
+Best setup on random folds: {'model': 'CatBoost', 'k': 50} RMSE 0.571 ± 0.034, R² 0.866
+Same setup on cluster folds: RMSE 0.611 ± 0.088, R² 0.839
+Original study setup on random folds: RMSE 0.753 ± 0.016, R² 0.767 ± 0.007
+  (the original paper reported test R² = 0.755 from one 70/30 split; our folds show its range: 0.761 to 0.778)
+Final Egc model saved with descriptors: ['nBondsM', 'piPC5', 'HybRatio', 'AETA_dBeta', 'GATS1d', 'SaaCH', 'NaasC', 'SaasC', 'piPC10', 'Xch-7d', 'piPC8', 'SlogP_VSA1', 'BCUTd-1h', 'ETA_epsilon_3', 'VSA_EState2', 'BalabanJ', 'fMF', 'ETA_dBeta', 'AATS2d', 'n6aRing', 'AATS4d', 'BCUTdv-1l', 'nRing', 'AATS0d', 'VSA_EState4', 'AXp-1d', 'SlogP_VSA3', 'AXp-2d', 'SpMax_A', 'AATS3Z', 'C3SP2', 'fragCpx', 'TopoPSA', 'AXp-4d', 'AXp-3d', 'MID_h', 'SlogP_VSA2', 'EState_VSA4', 'MIC5', 'piPC2', 'SdO', 'GATS1Z', 'GGI4', 'AATS3dv', 'TopoPSA(NO)', 'VSA_EState3', 'MPC10', 'GGI5', 'AXp-0d', 'Xpc-4d']
+Saved files: ['egc_config.json', 'fig_parity_best.png', 'fig_random_vs_cluster.png', 'fig_rmse_vs_k.png', 'final_egc_model.joblib', 'fold_results.csv', 'oof_predictions.csv', 'phase2_log.txt', 'requirements_phase2.txt', 'summary.csv', 'wilcoxon.csv']
+Phase 2 complete.
+Phase 2 run: 2026-11-08T15:46:23 | SEED = 42 | REPEATS = 5 | KS = [8, 20, 50]
+Development polymers with Egc: 3041 | descriptors available: 475
+Resuming: 10 folds already finished
+random  repeat 1 fold 0 done in   121 s | total   2.0 min
+random  repeat 1 fold 1 done in   118 s | total   4.0 min
+random  repeat 1 fold 2 done in   119 s | total   6.0 min
+random  repeat 1 fold 3 done in   117 s | total   7.9 min
+random  repeat 1 fold 4 done in   118 s | total   9.9 min
+random  repeat 2 fold 0 done in   116 s | total  11.8 min
+random  repeat 2 fold 1 done in   119 s | total  13.8 min
+random  repeat 2 fold 2 done in   120 s | total  15.8 min
+random  repeat 2 fold 3 done in   118 s | total  17.8 min
+random  repeat 2 fold 4 done in   119 s | total  19.8 min
+random  repeat 3 fold 0 done in   118 s | total  21.7 min
+random  repeat 3 fold 1 done in   122 s | total  23.8 min
+random  repeat 3 fold 2 done in   116 s | total  25.7 min
+random  repeat 3 fold 3 done in   123 s | total  27.7 min
+random  repeat 3 fold 4 done in   121 s | total  29.8 min
+random  repeat 4 fold 0 done in   122 s | total  31.8 min
+random  repeat 4 fold 1 done in   116 s | total  33.7 min
+random  repeat 4 fold 2 done in   128 s | total  35.9 min
+random  repeat 4 fold 3 done in   113 s | total  37.7 min
+random  repeat 4 fold 4 done in   120 s | total  39.7 min
+Main evaluation finished.
+Best setup on random folds: {'model': 'CatBoost', 'k': 50} RMSE 0.559 ± 0.033, R² 0.872
+Same setup on cluster folds: RMSE 0.611 ± 0.088, R² 0.839
+Original study setup on random folds: RMSE 0.744 ± 0.030, R² 0.773 ± 0.018
+  (the original paper reported test R² = 0.755 from one 70/30 split; our folds show its range: 0.738 to 0.804)
+Final Egc model saved with descriptors: ['nBondsM', 'piPC5', 'HybRatio', 'AETA_dBeta', 'GATS1d', 'SaaCH', 'NaasC', 'SaasC', 'piPC10', 'Xch-7d', 'piPC8', 'SlogP_VSA1', 'BCUTd-1h', 'ETA_epsilon_3', 'VSA_EState2', 'BalabanJ', 'fMF', 'ETA_dBeta', 'AATS2d', 'n6aRing', 'AATS4d', 'BCUTdv-1l', 'nRing', 'AATS0d', 'VSA_EState4', 'AXp-1d', 'SlogP_VSA3', 'AXp-2d', 'SpMax_A', 'AATS3Z', 'C3SP2', 'fragCpx', 'TopoPSA', 'AXp-4d', 'AXp-3d', 'MID_h', 'SlogP_VSA2', 'EState_VSA4', 'MIC5', 'piPC2', 'SdO', 'GATS1Z', 'GGI4', 'AATS3dv', 'TopoPSA(NO)', 'VSA_EState3', 'MPC10', 'GGI5', 'AXp-0d', 'Xpc-4d']
+Saved files: ['egc_config.json', 'fig_parity_best.png', 'fig_random_vs_cluster.png', 'fig_rmse_vs_k.png', 'final_egc_model.joblib', 'fold_results.csv', 'oof_predictions.csv', 'phase2_log.txt', 'requirements_phase2.txt', 'summary.csv', 'wilcoxon.csv']
+Phase 2 complete.
+Tuning fold 0: best inner RMSE 0.585, params {'depth': 6, 'learning_rate': 0.09535194454382413, 'l2_leaf_reg': 10.504246637354722, 'iterations': 1229}
+Tuning fold 1: best inner RMSE 0.588, params {'depth': 7, 'learning_rate': 0.041439712369488305, 'l2_leaf_reg': 2.3468545932104643, 'iterations': 1976}
+Tuning fold 2: best inner RMSE 0.590, params {'depth': 9, 'learning_rate': 0.07094616077941152, 'l2_leaf_reg': 12.830911250345101, 'iterations': 1999}
+Tuning fold 3: best inner RMSE 0.585, params {'depth': 4, 'learning_rate': 0.0438009393389416, 'l2_leaf_reg': 1.0311622975054158, 'iterations': 1987}
+Tuning fold 4: best inner RMSE 0.591, params {'depth': 5, 'learning_rate': 0.0455404029093938, 'l2_leaf_reg': 4.9172714016062, 'iterations': 1995}
+Tuned CatBoost RMSE 0.572 ± 0.041 vs default 0.571 ± 0.034
+Final Egc model saved with descriptors: ['nBondsM', 'piPC5', 'HybRatio', 'AETA_dBeta', 'GATS1d', 'SaaCH', 'NaasC', 'SaasC', 'piPC10', 'Xch-7d', 'piPC8', 'SlogP_VSA1', 'BCUTd-1h', 'ETA_epsilon_3', 'VSA_EState2', 'BalabanJ', 'fMF', 'ETA_dBeta', 'AATS2d', 'n6aRing', 'AATS4d', 'BCUTdv-1l', 'nRing', 'AATS0d', 'VSA_EState4', 'AXp-1d', 'SlogP_VSA3', 'AXp-2d', 'SpMax_A', 'AATS3Z', 'C3SP2', 'fragCpx', 'TopoPSA', 'AXp-4d', 'AXp-3d', 'MID_h', 'SlogP_VSA2', 'EState_VSA4', 'MIC5', 'piPC2', 'SdO', 'GATS1Z', 'GGI4', 'AATS3dv', 'TopoPSA(NO)', 'VSA_EState3', 'MPC10', 'GGI5', 'AXp-0d', 'Xpc-4d']
+Saved files: ['egc_config.json', 'fig_parity_best.png', 'fig_random_vs_cluster.png', 'fig_rmse_vs_k.png', 'final_egc_model.joblib', 'fold_results.csv', 'oof_predictions.csv', 'phase2_log.txt', 'requirements_phase2.txt', 'summary.csv', 'tuning_results.csv', 'wilcoxon.csv']
+Phase 2 complete.
+Phase 2 run: 2026-11-08T20:58:19 | SEED = 42 | REPEATS = 5 | KS = [8, 20, 50, 100]
+Development polymers with Egc: 3041 | descriptors available: 475
+Resuming: 360 fold × setup results already finished
+random  repeat 0 fold 0: 3 setups in    88 s | total   1.5 min
+random  repeat 0 fold 1: 3 setups in    84 s | total   2.9 min
+random  repeat 0 fold 2: 3 setups in   106 s | total   4.6 min
+random  repeat 0 fold 3: 3 setups in    87 s | total   6.1 min
+random  repeat 0 fold 4: 3 setups in    87 s | total   7.5 min
+random  repeat 1 fold 0: 3 setups in    85 s | total   8.9 min
+random  repeat 1 fold 1: 3 setups in    86 s | total  10.4 min
+random  repeat 1 fold 2: 3 setups in    87 s | total  11.8 min
+random  repeat 1 fold 3: 3 setups in    86 s | total  13.2 min
+random  repeat 1 fold 4: 3 setups in    85 s | total  14.7 min
+random  repeat 2 fold 0: 3 setups in    87 s | total  16.1 min
+random  repeat 2 fold 1: 3 setups in    82 s | total  17.5 min
+random  repeat 2 fold 2: 3 setups in    84 s | total  18.9 min
+random  repeat 2 fold 3: 3 setups in    85 s | total  20.3 min
+random  repeat 2 fold 4: 3 setups in    85 s | total  21.7 min
+random  repeat 3 fold 0: 3 setups in    85 s | total  23.1 min
+random  repeat 3 fold 1: 3 setups in    86 s | total  24.6 min
+random  repeat 3 fold 2: 3 setups in    85 s | total  26.0 min
+random  repeat 3 fold 3: 3 setups in    86 s | total  27.4 min
+random  repeat 3 fold 4: 3 setups in    84 s | total  28.8 min
+random  repeat 4 fold 0: 3 setups in    84 s | total  30.2 min
+random  repeat 4 fold 1: 3 setups in    85 s | total  31.6 min
+random  repeat 4 fold 2: 3 setups in    88 s | total  33.1 min
+random  repeat 4 fold 3: 3 setups in    85 s | total  34.5 min
+random  repeat 4 fold 4: 3 setups in    86 s | total  35.9 min
+cluster repeat 0 fold 0: 3 setups in    84 s | total  37.3 min
+cluster repeat 0 fold 1: 3 setups in    84 s | total  38.7 min
+cluster repeat 0 fold 2: 3 setups in    88 s | total  40.2 min
+cluster repeat 0 fold 3: 3 setups in    85 s | total  41.6 min
+cluster repeat 0 fold 4: 3 setups in    84 s | total  43.0 min
+Main evaluation finished.
+Best setup on random folds: {'model': 'CatBoost', 'k': 100} RMSE 0.527 ± 0.027, R² 0.886
+Same setup on cluster folds: RMSE 0.573 ± 0.086, R² 0.859
+Original study setup on random folds: RMSE 0.744 ± 0.030, R² 0.773 ± 0.018
+  (the original paper reported test R² = 0.755 from one 70/30 split; our folds show its range: 0.738 to 0.804)
+Final Egc model saved with descriptors: ['nBondsM', 'piPC5', 'HybRatio', 'AETA_dBeta', 'GATS1d', 'SaaCH', 'NaasC', 'SaasC', 'piPC10', 'Xch-7d', 'piPC8', 'SlogP_VSA1', 'BCUTd-1h', 'ETA_epsilon_3', 'VSA_EState2', 'BalabanJ', 'fMF', 'ETA_dBeta', 'AATS2d', 'n6aRing', 'AATS4d', 'BCUTdv-1l', 'nRing', 'AATS0d', 'VSA_EState4', 'AXp-1d', 'SlogP_VSA3', 'AXp-2d', 'SpMax_A', 'AATS3Z', 'C3SP2', 'fragCpx', 'TopoPSA', 'AXp-4d', 'AXp-3d', 'MID_h', 'SlogP_VSA2', 'EState_VSA4', 'MIC5', 'piPC2', 'SdO', 'GATS1Z', 'GGI4', 'AATS3dv', 'TopoPSA(NO)', 'VSA_EState3', 'MPC10', 'GGI5', 'AXp-0d', 'Xpc-4d', 'BCUTZ-1l', 'MID_N', 'AATS2Z', 'MID_O', 'RotRatio', 'ETA_eta_BR', 'SMR_VSA6', 'Xc-3d', 'AMW', 'ATSC1Z', 'GGI7', 'EState_VSA8', 'EState_VSA3', 'MWC08', 'EState_VSA5', 'AATS1Z', 'AATS1dv', 'AATSC0d', 'Xp-5d', 'AATS4Z', 'SMR_VSA5', 'MIC2', 'EState_VSA6', 'EState_VSA7', 'SlogP_VSA8', 'AATS4dv', 'Xc-5d', 'SssO', 'AATS0Z', 'SIC5', 'BCUTdv-1h', 'GGI3', 'ATSC1d', 'MATS1Z', 'SlogP_VSA5', 'SMR_VSA3', 'Xch-5dv', 'SMR_VSA9', 'SdssC', 'TSRW10', 'AATSC1d', 'EState_VSA2', 'BCUTd-1l', 'SpMAD_Dt', 'AETA_beta_ns_d', 'NssCH2', 'GGI9', 'VSA_EState8', 'SMR_VSA1', 'MID_C']
+Saved files: ['egc_config.json', 'fig_parity_best.png', 'fig_random_vs_cluster.png', 'fig_rmse_vs_k.png', 'final_egc_model.joblib', 'fold_results.csv', 'oof_predictions.csv', 'phase2_log.txt', 'requirements_phase2.txt', 'summary.csv', 'tuning_results.csv', 'wilcoxon.csv']
+Phase 2 complete.

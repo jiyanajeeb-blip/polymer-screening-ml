@@ -1,0 +1,4 @@
+Measured property,n,Mean baseline RMSE (eV),Best model (descriptors),RMSE (eV),R²,vs mean (%),Better than mean in folds,p vs mean,+ DFT predictions RMSE (eV),p (+DFT vs without)
+optical gap,174,0.260 ± 0.043,"CatBoost, k = 50",0.166 ± 0.030,0.57 ± 0.12,-36.3,25/25,5.960464477539063e-08,0.165,0.2996123433113098
+−HOMO,197,0.233 ± 0.036,"Gaussian process, k = 50",0.192 ± 0.036,0.28 ± 0.19,-17.5,23/25,5.960464477539062e-07,0.193,0.39571136236190796
+−LUMO,185,0.306 ± 0.028,"CatBoost, k = 50",0.221 ± 0.025,0.45 ± 0.14,-27.9,25/25,5.960464477539063e-08,0.222,0.39571136236190796

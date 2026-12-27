@@ -1,0 +1,37 @@
+{
+ "oxides": {
+  "ZnO": {
+   "EA": 4.1,
+   "IE": 7.4
+  },
+  "TiO2": {
+   "EA": 4.05,
+   "IE": 7.25
+  }
+ },
+ "window": [
+  1.8,
+  2.5
+ ],
+ "offset": 0.3,
+ "sa_max": 6.0,
+ "n_pairs": 40000,
+ "max_describe": 8000,
+ "n_mc": 2000,
+ "funnel": {
+  "Pairs tried": 40000,
+  "Valid joins": 39937,
+  "New and unique": 39931,
+  "Inside all three domains": 8422,
+  "Described": 8000,
+  "ZnO: pass on point predictions": 846,
+  "ZnO: probability \u2265 0.5": 253,
+  "TiO2: pass on point predictions": 783,
+  "TiO2: probability \u2265 0.5": 221
+ },
+ "thresholds": {
+  "Egc": 0.6,
+  "Ei": 0.4,
+  "Eea": 0.4
+ }
+}

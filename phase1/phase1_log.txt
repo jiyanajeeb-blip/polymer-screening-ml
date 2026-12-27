@@ -1,0 +1,39 @@
+Phase 1 run: 2026-11-08T14:47:53 | SEED = 42
+Egc: 3380 rows, values 0.0205 to 9.8627 eV  [OK]
+Ei: 370 rows, values 3.5577 to 9.8385 eV  [OK]
+Eea: 368 rows, values 0.3936 to 5.1781 eV  [OK]
+Egb: 561 rows, values 0.3906 to 10.1137 eV  [OK]
+Egc: 3380 unique polymers after cleaning
+Ei: 370 unique polymers after cleaning
+Eea: 368 unique polymers after cleaning
+Egb: 561 unique polymers after cleaning
+Total unique polymers: 3409
+  Egc: 3380
+  Ei: 370
+  Eea: 368
+  Egb: 561
+  Ei and Eea: 368
+  Egc, Ei and Eea: 351
+  Egc and Egb: 543
+Ei - Eea vs Egc: n = 351, Pearson r = 0.976, median |difference| = 0.004 eV
+  within 0.05 eV: 252,  more than 0.5 eV apart: 25
+Mordred descriptors computed: 1613
+Dropped 871 mostly-missing and 983 constant/near-constant columns; kept 475
+Original 8 descriptors all kept: True
+Polymers with any remaining blank descriptor: 59 (left blank; handled inside the folds in Phase 2)
+Morgan fingerprints saved: (3409, 2048)
+Egc: 3041 for development, 339 locked
+Ei: 333 for development, 37 locked
+Eea: 331 for development, 37 locked
+Egb: 504 for development, 57 locked
+Butina clusters: 1568 | largest: 123 | singletons: 1181
+Polymers per cluster fold:
+              Egc  Ei  Eea
+cluster_fold              
+0             610  67   67
+1             609  66   65
+2             609  66   65
+3             605  67   67
+4             608  67   67
+Saved files: ['cv_splits.csv', 'data_clean.csv', 'features_mordred.csv', 'features_morgan.npz', 'overlap.png', 'phase1_log.txt', 'physics_check.png', 'relation_outliers.csv', 'requirements_phase1.txt']
+Phase 1 complete.

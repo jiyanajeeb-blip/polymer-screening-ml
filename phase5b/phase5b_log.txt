@@ -1,0 +1,10 @@
+Phase 5b run: 2026-11-09T09:28:54 | candidates 8000 | consistency max 0.5
+Fully conjugated backbone: 5.1% of described candidates (407)
+Consistent (|Ei − Eea − Egc| ≤ 0.5 eV): 48.4%; among conjugated: 26.8%
+Both: 109
+ZnO: outside band gap window 6516; LUMO rule fails 864; HOMO rule fails 12 (of 8000)
+TiO2: outside band gap window 6516; LUMO rule fails 1012; HOMO rule fails 62 (of 8000)
+ZnO: point pass 30; probability ≥ 0.5: 13 (43% of point passes); ≥ 0.8: 1; top-30 overlap point vs probability 23/30; point top 30 median probability 0.48
+TiO2: point pass 24; probability ≥ 0.5: 11 (46% of point passes); ≥ 0.8: 1; top-30 overlap point vs probability 22/30; point top 30 median probability 0.48
+Candidates on both shortlists: 28/30
+Phase 5b complete.

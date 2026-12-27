@@ -1,0 +1,4 @@
+Measured property,Random folds: best RMSE (eV),Random: vs mean (%),Grouped: best model,Grouped: best RMSE (eV),Grouped: mean baseline (eV),Grouped: vs mean (%),Grouped: unique test folds,Grouped: better than mean in folds,Grouped: p vs mean
+optical gap,0.166,-36.3,"CatBoost, k = 50",0.193 ± 0.069,0.222 ± 0.050,-12.9,21,16/21,0.0033
+−HOMO,0.192,-17.5,"CatBoost, k = 50",0.211 ± 0.037,0.232 ± 0.043,-9.1,25,23/25,8.2e-06
+−LUMO,0.221,-27.9,"Random forest, k = 50",0.291 ± 0.073,0.307 ± 0.080,-5.2,21,15/21,0.026
